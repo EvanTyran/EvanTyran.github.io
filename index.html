@@ -35,10 +35,17 @@ h1{font-size:clamp(42px,7vw,64px);line-height:1.02;letter-spacing:-.03em}
 .amber{background:#fca311;color:#14213d}
 .outline{border:1.5px solid #3b4a6b;color:#fff;font-weight:600;padding:12.5px 24px}
 .side{flex:1 1 300px;min-width:0}
-.side .tile{flex:1;padding:32px;display:flex;flex-direction:column;gap:6px}
+.side .tile{flex:1;padding:28px 32px;display:flex;flex-direction:column;gap:6px}
+.side .tile:first-child{flex:none}
 .label{font-size:13px;font-weight:600;color:#0e7490;letter-spacing:.05em;text-transform:uppercase}
-.big{font-size:56px;letter-spacing:-.03em;line-height:1.05}
+.big{font-family:'Manrope',sans-serif;font-weight:800;font-size:48px;letter-spacing:-.03em;line-height:1.05}
 .muted{font-size:15px;line-height:1.5;color:#4b5563}
+.cred{background:#fca311;color:#14213d;gap:14px!important}
+.cred .label{color:#14213d;font-weight:700}
+.cred .item{display:flex;flex-direction:column;gap:2px}
+.cred .item+.item{border-top:1px solid rgba(20,33,61,.28);padding-top:14px}
+.cred b{font-family:'Manrope',sans-serif;font-weight:800;font-size:19px;line-height:1.2}
+.cred small{font-size:13px;line-height:1.4}
 .feature{flex:2 1 560px;padding:40px;display:flex;flex-wrap:wrap;gap:28px;align-items:center}
 .feature>div:first-child{flex:1 1 280px;display:flex;flex-direction:column;gap:12px}
 .feature h2{font-size:28px;line-height:1.2;letter-spacing:-.02em}
@@ -93,18 +100,15 @@ a:focus-visible{outline:3px solid #0e7490;outline-offset:3px;border-radius:6px}
 <div class="side col">
 <div class="tile">
 <div class="label">Experience</div>
-<div class="big" style="font-family:'Manrope',sans-serif;font-weight:800">10+ yrs</div>
+<div class="big">10+ yrs</div>
 <div class="muted">Supply chain analytics and category management</div>
 </div>
-<div class="tile" style="background:#fca311;color:#14213d">
-<div class="label" style="color:#14213d">Credential</div>
-<div style="font-family:'Manrope',sans-serif;font-weight:800;font-size:34px;letter-spacing:-.02em;line-height:1.1">IBF-Certified Forecaster</div>
-<div style="font-size:15px">Institute of Business Forecasting</div>
+<div class="tile cred">
+<div class="label">Credentials</div>
+<div class="item"><b>IBF-Certified Forecaster</b><small>Institute of Business Forecasting</small></div>
+<div class="item"><b>MIT Applied Data Science</b><small>Leveraging AI for Effective Decision-Making</small></div>
+<div class="item"><b>Generative AI Leader</b><small>Google Cloud</small></div>
 </div>
-<div class="tile" style="background:#fca311;color:#14213d">
-<div class="label" style="color:#14213d">Credential</div>
-<div style="font-family:'Manrope',sans-serif;font-weight:800;font-size:34px;letter-spacing:-.02em;line-height:1.1">MIT Applied Data Science</div>
-<div style="font-size:15px">Leveraging AI for Effective Decision-Making</div>
 </div>
 </div>
 
